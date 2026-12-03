@@ -1,0 +1,18 @@
+#include <stdio.h>
+/* Include other headers as needed */
+int main()
+{ long long int n, rev=0;
+ scanf("%d", &n);
+  long long int d=n%10;
+ n=n/10;
+  rev=rev*10+d; 
+ d=n%10;
+ n=n/10;
+ rev=rev*10+d; 
+ d=n%10;
+ n=n/10;
+ rev=rev*10+d; 
+ rev=rev*10+n;
+ printf("%d",rev);
+    return 0;
+}
