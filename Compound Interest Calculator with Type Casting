@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <math.h>
+int main() {
+    int principal;
+    float rate, time, amount, CI;
+    scanf("%d", &principal);
+    scanf("%f", &rate);
+    scanf("%f", &time);
+    amount = (float)principal * pow(1 + rate / 100, time);
+    CI = amount - (float)principal;
+    printf("Compound Interest = %.2f\n", CI);
+    return 0;
+}
